@@ -261,6 +261,55 @@
       ]
     },
     {
+      "filename": "commands.py",
+      "label": "Commands v1.3",
+      "description": "Lists the plugins loaded on the server and the commands each one adds, with the permission level each command needs (including qlx_perm_ overrides from the config). !lc gives a short summary; !lc <plugin> lists a plugin's commands. Updated version of BarelyMiSSeD's commands plugin. Works on minqlx and minqlxtended.",
+      "requires_qlsm_version": "1.36.0",
+      "commands": [
+        {
+          "description": "List the plugins loaded on the server.",
+          "name": "plugins",
+          "permission": 0
+        },
+        {
+          "description": "List the plugins and how many commands each has; with a plugin name, list that plugin's commands and their permission levels.",
+          "name": "lc",
+          "permission": 0,
+          "usage": "[plugin]"
+        },
+        {
+          "description": "Same as !lc.",
+          "name": "listcmds",
+          "permission": 0,
+          "usage": "[plugin]"
+        },
+        {
+          "description": "Same as !lc.",
+          "name": "listcommands",
+          "permission": 0,
+          "usage": "[plugin]"
+        }
+      ],
+      "cvars": [
+        {
+          "cvar": "qlx_commandsAdmin",
+          "default": 0,
+          "description": "Permission level needed for !plugins and !lc. Read when the plugin loads: reload the plugin after changing it.",
+          "label": "Permission level",
+          "max": 5,
+          "min": 0,
+          "type": "number"
+        },
+        {
+          "cvar": "qlx_commandsOnlyEligible",
+          "default": true,
+          "description": "On: players only see the commands they can use. Off: all commands are listed.",
+          "label": "Only show usable commands",
+          "type": "bool"
+        }
+      ]
+    },
+    {
       "filename": "factoryvote.py",
       "label": "Factory Vote v1.8",
       "description": "Lets players vote for a factory listed in baseq3/factories.txt. A matching <factory>.cfg in the plugins folder is run when the vote passes, and restore.cfg can reset the settings afterwards.",

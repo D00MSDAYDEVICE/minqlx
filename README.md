@@ -6,6 +6,7 @@ Collection of plugins for Quake Live - Add to your server's minqlx-plugins folde
 [autokick](https://github.com/D00MSDAYDEVICE/minqlx/#autokickpy-right-click--save-) ✅<br>
 [backfill](https://github.com/D00MSDAYDEVICE/minqlx/#backfillpy-right-click--save-)<br>
 [backfire](https://github.com/D00MSDAYDEVICE/minqlx/#backfirepy-right-click--save-) ✅<br> 
+[commands](https://github.com/D00MSDAYDEVICE/minqlx#commandspy-right-click--save-) ✅<br>
 [factoryvote](https://github.com/D00MSDAYDEVICE/minqlx#lastmapspy-right-click--save-)<br>
 [fragdex](https://github.com/D00MSDAYDEVICE/minqlx#fragdexpy-right-click--save-) ✅<br>
 [fragq](https://github.com/D00MSDAYDEVICE/minqlx#fragqpy-right-click--save-) ✅<br>
@@ -94,6 +95,24 @@ Minimum amout of health before punishing further (1 prevents death)<br>
 
 `qlx_logDir`
 Optional log directory, default is serverfolder/logs/backfire.log<br>
+
+## commands.py [right-click & save](https://raw.githubusercontent.com/D00MSDAYDEVICE/minqlx/refs/heads/main/commands.py) <br>
+Lists the plugins loaded on the server and the commands each one adds.<br>
+Works on both minqlx and Minqlx Extended. Updated version of [BarelyMiSSeD](https://github.com/BarelyMiSSeD)'s commands plugin.<br>
+<br>
+● Shows each command's permission level, including `qlx_perm_<command>` overrides from your config<br>
+● Players only see the commands they can use (optional)<br>
+● Short summary by default; search a plugin to see its commands (5 plugins at most per search)<br>
+● 3 second wait per player between lists<br>
+
+**Commands:**<br>
+**!plugins** - Lists the loaded plugins<br>
+**!lc** - Lists the plugins and how many commands each has (also **!listcmds**, **!listcommands**)<br>
+**!lc** `<plugin>` - Lists the commands of plugins whose name contains `<plugin>`, with their permission levels<br>
+
+**CVARS:**<br>
+`qlx_commandsAdmin 0` - Permission level for !plugins and !lc (read when the plugin loads: `!reload commands` after changing it)<br>
+`qlx_commandsOnlyEligible 1` - 0 lists every command, not only the ones the player can use<br>
 
 ## factoryvote.py [right-click & save](https://raw.githubusercontent.com/D00MSDAYDEVICE/minqlx/refs/heads/main/factoryvote.py) <br>
 
