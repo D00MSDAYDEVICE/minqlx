@@ -7,7 +7,7 @@ Collection of plugins for Quake Live - Add to your server's minqlx-plugins folde
 [backfill](https://github.com/D00MSDAYDEVICE/minqlx/#backfillpy-right-click--save-)<br>
 [backfire](https://github.com/D00MSDAYDEVICE/minqlx/#backfirepy-right-click--save-) ✅<br> 
 [commands](https://github.com/D00MSDAYDEVICE/minqlx#commandspy-right-click--save-) ✅<br>
-[factoryvote](https://github.com/D00MSDAYDEVICE/minqlx#lastmapspy-right-click--save-)<br>
+[factoryvote](https://github.com/D00MSDAYDEVICE/minqlx#factoryvotepy-right-click--save-)<br>
 [fragdex](https://github.com/D00MSDAYDEVICE/minqlx#fragdexpy-right-click--save-) ✅<br>
 [fragq](https://github.com/D00MSDAYDEVICE/minqlx#fragqpy-right-click--save-) ✅<br>
 [lastmaps](https://github.com/D00MSDAYDEVICE/minqlx/#lastmapspy-right-click--save-)<br>
